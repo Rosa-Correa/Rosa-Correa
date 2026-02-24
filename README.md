@@ -55,7 +55,7 @@ Responsive frontend development with HTML, CSS, and JavaScript, implementation o
 🗃️ Database Programming with SQL – Oracle Academy (2024)
 🤖 Google AI Essentials (2024)
 
-##📫 Let’s Connect!
+#📫 Let’s Connect!
    
 Open to technical collaborations and projects related to web development, QA, and databases.
 - **LinkedIn:** www.linkedin.com/in/rosa-isella
