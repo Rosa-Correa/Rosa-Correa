@@ -1,73 +1,62 @@
-# ¡Hola! 👋 Soy Rosa Correa
+# Hello! 👋 I'm Rosa Correa
+💻 Software Engineer
+🛡️ Specialist in Databases & Cybersecurity
+📍 Colombia
 
-💻 Ingeniera de Software  
-🛡️ Especialista en Bases de Datos & Ciberseguridad  
-📍 Colombia  
+Passionate about web application development, quality assurance (QA), and the design of efficient and secure databases.
 
-Apasionada por el desarrollo de aplicaciones web, el aseguramiento de la calidad (QA) y el diseño de bases de datos eficientes y seguras.
+**🚀 About Me**
+I am a Software Engineer with experience in functional analysis, technical documentation, and software testing.
+I have a strong background in relational databases and information security, with a focus on well-structured, secure, and scalable solutions.
 
----
+I am especially interested in:
 
-## 🚀 Sobre mí
+**Web Development**
+Testing & QA
+Database Modeling and Optimization
+Application Security
 
-Soy Ingeniera de Software con experiencia en análisis funcional, documentación técnica y pruebas de software.  
-Tengo formación sólida en bases de datos relacionales y seguridad informática, con enfoque en soluciones bien estructuradas, seguras y escalables.
+**🛠️ Tech Stack**
 
-Me interesa especialmente:
-- Desarrollo Web
-- Testing & QA
-- Modelado y optimización de Bases de Datos
-- Seguridad en aplicaciones
+**💡 Languages & Frontend**
+HTML5
+CSS3
+JavaScript
+Bootstrap
 
----
+**🗃️ Databases**
+SQL
+PL/SQL
+Relational Modeling
+Normalization
+Oracle Database
 
-## 🛠️ Stack Tecnológico
+**🧪 Testing & QA**
+Functional Testing
+Web Services Validation (SOAP - SoapUI)
+Gherkin Methodology
 
-### 💡 Lenguajes y Frontend
-- HTML5
-- CSS3
-- JavaScript
-- Bootstrap
+**🔐 Cybersecurity**
+Risk Management
+Network Security
+Linux
+Vulnerability Identification
 
-### 🗃️ Bases de Datos
-- SQL
-- PL/SQL
-- Modelado relacional
-- Normalización
-- Oracle Database
+**📂 Featured Projects**
 
-### 🧪 Testing & QA
-- Pruebas funcionales
-- Validación de servicios web (SOAP - SoapUI)
-- Metodología Gherkin
+**🔹 AI-Powered Inserts App**
+Functional architecture design, technical documentation, and requirements analysis supported by AI tools.
 
-### 🔐 Ciberseguridad
-- Gestión de riesgos
-- Seguridad en redes
-- Linux
-- Identificación de vulnerabilidades
+**🔹 Raffle Landing Page**
+Responsive frontend development with HTML, CSS, and JavaScript, implementation of a dynamic shopping cart.
 
----
+**🎓 Certifications**
+🛡️ Google Cybersecurity Professional Certificate (2025)
+🗃️ Database Programming with SQL – Oracle Academy (2024)
+🤖 Google AI Essentials (2024)
 
-## 📂 Proyectos Destacados
-
-🔹 **App de Insertos con IA**  
-Diseño de arquitectura funcional, documentación técnica y análisis de requerimientos apoyado con herramientas de IA.
-
-🔹 **Landing Page de Sorteos**  
-Desarrollo frontend responsivo con HTML, CSS y JavaScript, implementación de carrito dinámico.
-
----
-
-## 🎓 Certificaciones
-
-- 🛡️ Google Cybersecurity Professional Certificate (2025)
-- 🗃️ Database Programming with SQL – Oracle Academy (2024)
-- 🤖 Google AI Essentials (2024)
-
----
-
-  ## 📫 ¡Conectemos!
-Abierta a colaboraciones técnicas y proyectos relacionados con desarrollo web, QA y bases de datos.
+##📫 Let’s Connect!
+   
+Open to technical collaborations and projects related to web development, QA, and databases.
 - **LinkedIn:** www.linkedin.com/in/rosa-isella
-- **Correo:** rosaisellacorrea@gmail.com
+- **Email:** rosaisellacorrea@gmail.com
